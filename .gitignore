@@ -1,0 +1,10 @@
+# Python Virtual Environments
+.venv/
+venv/
+
+# Massive Datasets (Do not upload to GitHub!)
+dataset/
+
+# Cache files
+__pycache__/
+*.pyc
